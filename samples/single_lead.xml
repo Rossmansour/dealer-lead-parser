@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?adf version="1.0"?>
+<adf>
+  <prospect status="new">
+    <requestdate>2026-12-18T14:32:00-08:00</requestdate>
+    <vehicle interest="buy" status="used">
+      <year>2021</year>
+      <make>Mazda</make>
+      <model>CX-5</model>
+      <trim>Grand Touring</trim>
+      <vin>jm3kfbdm5m0123456</vin>
+      <stock>P4471</stock>
+      <odometer units="mi">31,250</odometer>
+      <price type="asking" currency="USD">$26,995</price>
+    </vehicle>
+    <vehicle interest="trade-in" status="used">
+      <year>2016</year>
+      <make>Honda</make>
+      <model>Civic</model>
+      <odometer units="mi">88000</odometer>
+    </vehicle>
+    <customer>
+      <contact>
+        <name part="first">JANE</name>
+        <name part="last">DOE</name>
+        <email>Jane.Doe@Example.com </email>
+        <phone type="voice">(408) 555-0142</phone>
+        <address>
+          <street line="1">123 Main St</street>
+          <city>San Jose</city>
+          <regioncode>ca</regioncode>
+          <postalcode>95112</postalcode>
+        </address>
+      </contact>
+      <comments>Is this still available? I'd like to come in Saturday.</comments>
+    </customer>
+    <vendor><vendorname>Example Motors</vendorname></vendor>
+    <provider><name>Example Listings</name></provider>
+  </prospect>
+</adf>

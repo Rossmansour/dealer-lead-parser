@@ -1,0 +1,106 @@
+From: leads@listings.example
+To: internet-sales@dealer.example
+Subject: New Lead: 2021 Mazda CX-5
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7823674152458223300=="
+
+--===============7823674152458223300==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+You have a new lead.
+
+<?xml version=3D"1.0" encoding=3D"UTF-8"?>
+<?adf version=3D"1.0"?>
+<adf>
+  <prospect status=3D"new">
+    <requestdate>2026-12-18T14:32:00-08:00</requestdate>
+    <vehicle interest=3D"buy" status=3D"used">
+      <year>2021</year>
+      <make>Mazda</make>
+      <model>CX-5</model>
+      <trim>Grand Touring</trim>
+      <vin>jm3kfbdm5m0123456</vin>
+      <stock>P4471</stock>
+      <odometer units=3D"mi">31,250</odometer>
+      <price type=3D"asking" currency=3D"USD">$26,995</price>
+    </vehicle>
+    <vehicle interest=3D"trade-in" status=3D"used">
+      <year>2016</year>
+      <make>Honda</make>
+      <model>Civic</model>
+      <odometer units=3D"mi">88000</odometer>
+    </vehicle>
+    <customer>
+      <contact>
+        <name part=3D"first">JANE</name>
+        <name part=3D"last">DOE</name>
+        <email>Jane.Doe@Example.com </email>
+        <phone type=3D"voice">(408) 555-0142</phone>
+        <address>
+          <street line=3D"1">123 Main St</street>
+          <city>San Jose</city>
+          <regioncode>ca</regioncode>
+          <postalcode>95112</postalcode>
+        </address>
+      </contact>
+      <comments>Is this still available? I'd like to come in Saturday.</comme=
+nts>
+    </customer>
+    <vendor><vendorname>Example Motors</vendorname></vendor>
+    <provider><name>Example Listings</name></provider>
+  </prospect>
+</adf>
+
+--===============7823674152458223300==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>You have a new lead.</p><pre>&lt;?xml version=3D"1.0" encoding=
+=3D"UTF-8"?&gt;
+&lt;?adf version=3D"1.0"?&gt;
+&lt;adf&gt;
+  &lt;prospect status=3D"new"&gt;
+    &lt;requestdate&gt;2026-12-18T14:32:00-08:00&lt;/requestdate&gt;
+    &lt;vehicle interest=3D"buy" status=3D"used"&gt;
+      &lt;year&gt;2021&lt;/year&gt;
+      &lt;make&gt;Mazda&lt;/make&gt;
+      &lt;model&gt;CX-5&lt;/model&gt;
+      &lt;trim&gt;Grand Touring&lt;/trim&gt;
+      &lt;vin&gt;jm3kfbdm5m0123456&lt;/vin&gt;
+      &lt;stock&gt;P4471&lt;/stock&gt;
+      &lt;odometer units=3D"mi"&gt;31,250&lt;/odometer&gt;
+      &lt;price type=3D"asking" currency=3D"USD"&gt;$26,995&lt;/price&gt;
+    &lt;/vehicle&gt;
+    &lt;vehicle interest=3D"trade-in" status=3D"used"&gt;
+      &lt;year&gt;2016&lt;/year&gt;
+      &lt;make&gt;Honda&lt;/make&gt;
+      &lt;model&gt;Civic&lt;/model&gt;
+      &lt;odometer units=3D"mi"&gt;88000&lt;/odometer&gt;
+    &lt;/vehicle&gt;
+    &lt;customer&gt;
+      &lt;contact&gt;
+        &lt;name part=3D"first"&gt;JANE&lt;/name&gt;
+        &lt;name part=3D"last"&gt;DOE&lt;/name&gt;
+        &lt;email&gt;Jane.Doe@Example.com &lt;/email&gt;
+        &lt;phone type=3D"voice"&gt;(408) 555-0142&lt;/phone&gt;
+        &lt;address&gt;
+          &lt;street line=3D"1"&gt;123 Main St&lt;/street&gt;
+          &lt;city&gt;San Jose&lt;/city&gt;
+          &lt;regioncode&gt;ca&lt;/regioncode&gt;
+          &lt;postalcode&gt;95112&lt;/postalcode&gt;
+        &lt;/address&gt;
+      &lt;/contact&gt;
+      &lt;comments&gt;Is this still available? I'd like to come in Saturday.&=
+lt;/comments&gt;
+    &lt;/customer&gt;
+    &lt;vendor&gt;&lt;vendorname&gt;Example Motors&lt;/vendorname&gt;&lt;/ven=
+dor&gt;
+    &lt;provider&gt;&lt;name&gt;Example Listings&lt;/name&gt;&lt;/provider&gt;
+  &lt;/prospect&gt;
+&lt;/adf&gt;
+</pre></body></html>
+
+--===============7823674152458223300==--

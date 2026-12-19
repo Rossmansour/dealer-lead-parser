@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<adf>
+  <prospect>
+    <requestdate>2026-12-18T09:05:00-08:00</requestdate>
+    <vehicle interest="lease" status="new">
+      <year>2027</year><make>Toyota</make><model>RAV4</model><trim>XLE</trim>
+    </vehicle>
+    <customer><contact>
+      <name part="full">carlos rivera</name>
+      <phone type="cellphone">1-650-555-0199</phone>
+    </contact></customer>
+    <provider><name>OEM Lead Program</name></provider>
+  </prospect>
+  <prospect>
+    <requestdate>2026-12-18T09:40:00-08:00</requestdate>
+    <vehicle interest="buy" status="new">
+      <year>2027</year><make>Toyota</make><model>RAV4</model>
+    </vehicle>
+    <customer><contact>
+      <name part="first">Carlos</name><name part="last">Rivera</name>
+      <email>carlos.rivera@example.com</email>
+      <phone>650.555.0199</phone>
+    </contact></customer>
+    <provider><name>Example Listings</name></provider>
+  </prospect>
+</adf>
